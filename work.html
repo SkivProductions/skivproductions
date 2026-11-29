@@ -401,7 +401,13 @@
             .contact-text { max-width: 46rem; margin: 0 auto 4rem; }
         .contact-text p { color: var(--text-2); font-size: 1.05rem; line-height: 1.75; font-weight: 400; margin-bottom: 1.1rem; }
         .contact-text .contact-subtitle { font-size: 1.2rem; color: #fff; margin: 1.6rem 0 0; }
-    </style>
+            /* Vertical videos: same format as the Schijt Situatie campaign (fixed 9:16 stage) */
+        .project-media.vertical { width: 320px; max-width: 100%; aspect-ratio: 9 / 16; border-radius: 16px; justify-self: center; background: #141414; box-shadow: 0 20px 50px -25px rgba(0,0,0,0.9); }
+        .project-media.vertical iframe:not(.bg-blur) { left: 0; width: 100%; height: 100%; aspect-ratio: auto; transform: none; }
+        .project-media.vertical:hover iframe:not(.bg-blur) { transform: none; }
+        .project-media.vertical.playing iframe:not(.bg-blur) { transform: none !important; }
+        .project-media.vertical:hover .play { background: var(--accent); border-color: var(--accent); transform: scale(1.08); }
+</style>
     <link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preconnect" href="https://www.rushes.cc" crossorigin>
@@ -499,7 +505,6 @@
             <!-- 3. Ariella Zeitlin -->
             <article class="project fade-in">
                 <div class="project-media vertical" role="button" tabindex="0" aria-label="Play Ariella Zeitlin">
-                    <iframe class="bg-blur" src="https://www.rushes.cc/embed/01a227ee-fdd0-7b20-bb92-02d8ac52b026?norushes=1&nofreeze=1&nocontrols=1&nobigplay=1" title="" aria-hidden="true" tabindex="-1" loading="lazy" frameborder="0"></iframe>
                     <iframe src="https://www.rushes.cc/embed/01a227ee-fdd0-7b20-bb92-02d8ac52b026?norushes=1&nofreeze=1&nocontrols=1&nobigplay=1" title="Ariella Zeitlin – Concert production" loading="lazy" frameborder="0" allowfullscreen></iframe>
                     <span class="play" aria-hidden="true"></span>
                 </div>
@@ -513,7 +518,6 @@
             <!-- 4. Zwidemu -->
             <article class="project fade-in">
                 <div class="project-media vertical" role="button" tabindex="0" aria-label="Play Zwidemu">
-                    <iframe class="bg-blur" src="https://www.rushes.cc/embed/01a227f6-fa57-7dc2-9894-9e16c84bbde0?norushes=1&nofreeze=1&nocontrols=1&nobigplay=1" title="" aria-hidden="true" tabindex="-1" loading="lazy" frameborder="0"></iframe>
                     <iframe src="https://www.rushes.cc/embed/01a227f6-fa57-7dc2-9894-9e16c84bbde0?norushes=1&nofreeze=1&nocontrols=1&nobigplay=1" title="Zwidemu – Event coverage" loading="lazy" frameborder="0" allowfullscreen></iframe>
                     <span class="play" aria-hidden="true"></span>
                 </div>
@@ -528,7 +532,6 @@
             <!-- 5. Konsens -->
             <article class="project fade-in">
                 <div class="project-media vertical" role="button" tabindex="0" aria-label="Play Konsens">
-                    <iframe class="bg-blur" src="https://www.rushes.cc/embed/01a227ed-8501-7072-839f-847d47f347e4?norushes=1&nofreeze=1&nocontrols=1&nobigplay=1" title="" aria-hidden="true" tabindex="-1" loading="lazy" frameborder="0"></iframe>
                     <iframe src="https://www.rushes.cc/embed/01a227ed-8501-7072-839f-847d47f347e4?norushes=1&nofreeze=1&nocontrols=1&nobigplay=1" title="Konsens – Event teaser" loading="lazy" frameborder="0" allowfullscreen></iframe>
                     <span class="play" aria-hidden="true"></span>
                 </div>
