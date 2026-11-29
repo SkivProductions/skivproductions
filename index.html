@@ -408,9 +408,8 @@
     </style>
     <link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preconnect" href="https://player.vimeo.com" crossorigin>
-    <link rel="preconnect" href="https://i.vimeocdn.com" crossorigin>
-    <link rel="preconnect" href="https://f.vimeocdn.com" crossorigin>
+    <link rel="preconnect" href="https://www.rushes.cc" crossorigin>
+    <link rel="preconnect" href="https://media.rushes.cc" crossorigin>
     <link rel="prefetch" href="work.html">
     <link rel="prefetch" href="brands.html">
 </head>
@@ -462,14 +461,14 @@
         });
     </script>
 <script>
-/* While the visitor chooses, warm up the music page: load the Vimeo player and showreel in a hidden frame
+/* While the visitor chooses, warm up the music page: load the player and showreel in a hidden frame
    so it starts faster once work.html opens. Skipped on data-saver connections. */
 (function () {
     var c = navigator.connection || {};
     if (c.saveData) return;
     function warm() {
         var f = document.createElement('iframe');
-        f.src = 'https://player.vimeo.com/video/1131278088?dnt=1&autoplay=1&loop=1&autopause=0&muted=1&background=1&controls=0';
+        f.src = 'https://www.rushes.cc/embed/01a227d9-b0be-76e2-9e23-3f6128e4fe56?norushes=1&nofreeze=1&autoplay=1&loop=1&muted=1&nocontrols=1&nobigplay=1';
         f.setAttribute('aria-hidden', 'true');
         f.tabIndex = -1;
         f.style.cssText = 'position:absolute;width:2px;height:2px;border:0;opacity:0;pointer-events:none;left:-10px;top:-10px;';
